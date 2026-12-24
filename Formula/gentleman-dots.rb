@@ -1,28 +1,28 @@
 class GentlemanDots < Formula
   desc "Interactive TUI installer for Gentleman.Dots development environment"
   homepage "https://github.com/Gentleman-Programming/Gentleman.Dots"
-  version "2.12.1"
+  version "2.12.3"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Gentleman-Programming/Gentleman.Dots/releases/download/v#{version}/gentleman-installer-darwin-arm64"
-      sha256 "75372db1ac073769985944cb9ddf9d1ab10f3ae2bbc6a48f4b8d2eecf2397dbd"
+      sha256 "f5cfce3d69af97aca3d62d8793452cfb0a51ec1f099bf06cc22a4578bfe19387"
     end
     on_intel do
       url "https://github.com/Gentleman-Programming/Gentleman.Dots/releases/download/v#{version}/gentleman-installer-darwin-amd64"
-      sha256 "a7c82e312816b3b5ed218fbe6ac5376e5aa2b162426346726d7a673a05cf5d13"
+      sha256 "313284ccf238b464c519a5883bde398b8004f3489df77165badc0e89ca4bb90f"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Gentleman-Programming/Gentleman.Dots/releases/download/v#{version}/gentleman-installer-linux-arm64"
-      sha256 "a71d5a1a31c92aa6c07d95ace4a4e0c689f6404c25262768c850da71bc9a48a3"
+      sha256 "3729645ff32561612bab9806b7c43af3e7de5a53d15d6a0282e0fc2b64b56e01"
     end
     on_intel do
       url "https://github.com/Gentleman-Programming/Gentleman.Dots/releases/download/v#{version}/gentleman-installer-linux-amd64"
-      sha256 "15d3c4f4b34a0db65f2bfeb8eb1755fa36a39db4291b4a4c7e789639a853adba"
+      sha256 "c6540e3e4af9e36262347f7da7f5d10ffbe1676147bca82bb40b77cf847e0aae"
     end
   end
 
