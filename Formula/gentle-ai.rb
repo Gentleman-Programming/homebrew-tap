@@ -5,21 +5,21 @@
 class GentleAi < Formula
   desc "Gentle-AI — Ecosystem, Frameworks, Workflows for AI coding agents."
   homepage "https://gentlemanprogramming.com/"
-  version "5.5.1"
+  version "5.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Gentleman-Programming/gentle-ai/releases/download/v5.5.1/gentle-ai_5.5.1_darwin_amd64.tar.gz"
-      sha256 "6fd4a83e4fd089c964aa3d9fe26a39dd51fd15ae756b06ef6016536d76756fc7"
+      url "https://github.com/Gentleman-Programming/gentle-ai/releases/download/v5.6.0/gentle-ai_5.6.0_darwin_amd64.tar.gz"
+      sha256 "810efb9b37fa728bad9b4c7fccd9291595fc492d416e2b51e890b9fe10e62d41"
 
       define_method(:install) do
         bin.install "gentle-ai"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Gentleman-Programming/gentle-ai/releases/download/v5.5.1/gentle-ai_5.5.1_darwin_arm64.tar.gz"
-      sha256 "7f4c8655693fa665d1f8a18b15a3d39a80f35731c33d22085ab13679847d9d01"
+      url "https://github.com/Gentleman-Programming/gentle-ai/releases/download/v5.6.0/gentle-ai_5.6.0_darwin_arm64.tar.gz"
+      sha256 "0e69c833440e9a705014e8147464df6d6cbde38aaf9dc0ed879c6b32f64b971a"
 
       define_method(:install) do
         bin.install "gentle-ai"
@@ -29,15 +29,15 @@ class GentleAi < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Gentleman-Programming/gentle-ai/releases/download/v5.5.1/gentle-ai_5.5.1_linux_amd64.tar.gz"
-      sha256 "b4197b0719cbfe5932defeee247be100c2d81794e52cc3a69a6fdbdb95737d6a"
+      url "https://github.com/Gentleman-Programming/gentle-ai/releases/download/v5.6.0/gentle-ai_5.6.0_linux_amd64.tar.gz"
+      sha256 "58b072d10cb6f06309c65d653bd7d434adcc7ee30dd4f706d6e4ebb9c20a6376"
       define_method(:install) do
         bin.install "gentle-ai"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Gentleman-Programming/gentle-ai/releases/download/v5.5.1/gentle-ai_5.5.1_linux_arm64.tar.gz"
-      sha256 "20cb8578b3e88c418355530f1dc68028c422700d8e067f569e15e90a375a8fc7"
+      url "https://github.com/Gentleman-Programming/gentle-ai/releases/download/v5.6.0/gentle-ai_5.6.0_linux_arm64.tar.gz"
+      sha256 "e88cf1a120d4a41ff8c99796eeb4d2e8564e58969a358dd32d6c5fc3e03adbc3"
       define_method(:install) do
         bin.install "gentle-ai"
       end
