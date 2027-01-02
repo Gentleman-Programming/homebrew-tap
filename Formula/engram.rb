@@ -5,21 +5,21 @@
 class Engram < Formula
   desc "Persistent memory for AI coding agents. Agent-agnostic, single binary, zero dependencies."
   homepage "https://github.com/Gentleman-Programming/engram"
-  version "3.10.0"
+  version "3.11.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Gentleman-Programming/engram/releases/download/v3.10.0/engram_3.10.0_darwin_amd64.tar.gz"
-      sha256 "7a860997649edfc19b25d904b645e5de59f41d666b63ff864a270c1d2a145be6"
+      url "https://github.com/Gentleman-Programming/engram/releases/download/v3.11.0/engram_3.11.0_darwin_amd64.tar.gz"
+      sha256 "38a9a1751c8033023e770e4305bffcc0719e704eac78dba445d4546c3e0fc8a5"
 
       define_method(:install) do
         bin.install "engram"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Gentleman-Programming/engram/releases/download/v3.10.0/engram_3.10.0_darwin_arm64.tar.gz"
-      sha256 "ffdc8bbf83fa8545cb4aae7ea2ec13ac740a37f49aefd79815d342d2fb0585f1"
+      url "https://github.com/Gentleman-Programming/engram/releases/download/v3.11.0/engram_3.11.0_darwin_arm64.tar.gz"
+      sha256 "7d4278e77e55ff5d2376a271107263eb1d1aff13c09c880e8209df35daa466e2"
 
       define_method(:install) do
         bin.install "engram"
@@ -29,15 +29,15 @@ class Engram < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Gentleman-Programming/engram/releases/download/v3.10.0/engram_3.10.0_linux_amd64.tar.gz"
-      sha256 "12ea7c2661fa2ce9b04e7efa01a5c1ad710ec3792eea191a520a18b5f8cc2d2d"
+      url "https://github.com/Gentleman-Programming/engram/releases/download/v3.11.0/engram_3.11.0_linux_amd64.tar.gz"
+      sha256 "c4e256c34da6d97811bd5e725eeec620ce0c11e2e0876f31df782faf3c307be1"
       define_method(:install) do
         bin.install "engram"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Gentleman-Programming/engram/releases/download/v3.10.0/engram_3.10.0_linux_arm64.tar.gz"
-      sha256 "3580e5cd141ecb6b878f0fa43ff722e933bfb2c0eb9532bd685eef96df321ea2"
+      url "https://github.com/Gentleman-Programming/engram/releases/download/v3.11.0/engram_3.11.0_linux_arm64.tar.gz"
+      sha256 "40f5eab48416a63ee527bc83d55508cf8546e0024844802a624d394e4e4b3c45"
       define_method(:install) do
         bin.install "engram"
       end
